@@ -127,7 +127,7 @@ Follow these steps to get Finstreet up and running on your local machine.
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/kingslayer35/finstreet_final.git
+    git clone https://github.com/Aditi3612/finstreet_final.git
     cd finstreet_final
     ```
 
