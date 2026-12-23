@@ -1,4 +1,4 @@
-#  Finstreet: ML-Driven Financial Backtesting & Analysis System
+# TradeFlow: ML-Driven Financial Backtesting & Analysis System
 
 <div align="center">
 
